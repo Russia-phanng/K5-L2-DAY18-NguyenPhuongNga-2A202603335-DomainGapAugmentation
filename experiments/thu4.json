@@ -1,0 +1,16 @@
+{
+  "note": "Từ thu3, thêm mosaic=0.5 và mixup=0.2 (augmentation nâng cao) để tăng đa dạng ngữ cảnh và giảm domain gap.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5,
+    "mixup": 0.2
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
